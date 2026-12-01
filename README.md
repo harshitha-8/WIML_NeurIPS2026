@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/reveal.gif" width="52%" alt="The same cotton plot at day 0, day 3 and day 7 of defoliation">
+  <img src="docs/assets/reveal.gif" width="52%" alt="The same cotton plot before and after defoliation">
 </p>
-<p align="center"><i>One plot, three dates. The occluder leaves; the objects do not.</i></p>
+<p align="center"><i>One plot before and after defoliation. The occluder leaves; the objects do not.</i></p>
 
 <p align="center">
   <img src="docs/assets/method_overview.gif" width="100%" alt="TePD: the training path uses the later view through a frozen oracle; the inference path uses the student alone">
